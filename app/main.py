@@ -18,6 +18,8 @@ from app.core.dependencies import get_current_user
 from fastapi import APIRouter, Depends
 
 
+import utils.transport
+import utils.session
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     # Tables are pre-created in Neon via scripts/create_tables.py.
